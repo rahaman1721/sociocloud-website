@@ -117,8 +117,7 @@ As the **Lead Frontend Developer & UI/UX Designer**, I was responsible for:
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#FrontendDeveloper #UIUXDeveloper #React19 #TypeScript #TailwindCSS #Figma #ChennaiJobs #MaduraiJobs #IndiaTech #SingaporeJobs #DubaiJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: FrontendDeveloper, UIUXDeveloper, React19, TypeScript, TailwindCSS, Figma, ChennaiJobs, MaduraiJobs, IndiaTech, SingaporeJobs, DubaiJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
